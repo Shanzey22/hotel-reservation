@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 12px;
+}
+
+.floor {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.label {
+  width: 80px;
+}
+
+.room {
+  width: 50px;
+  padding: 8px;
+  margin: 2px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.free {
+  background: #c8f7c5;
+}
+
+.occupied {
+  background: #ff7675;
+}
